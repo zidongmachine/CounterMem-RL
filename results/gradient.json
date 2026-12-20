@@ -1,0 +1,7 @@
+{
+  "objective": 0.3193151535058687,
+  "paths": 75,
+  "finite_difference_max": 9.403960249398935e-12,
+  "fixed_relative_l2": 0.6843796273625277,
+  "replan_relative_l2": 2.579603064527303e-16
+}

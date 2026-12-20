@@ -1,0 +1,16 @@
+{
+  "data_seed": 1904182,
+  "buckets": [[8,2],[8,4],[16,2],[16,4],[16,8],[32,2],[32,4],[32,8]],
+  "per_bucket": {"train":450,"dev":60,"test":136},
+  "seeds": [101,202,303,404,505],
+  "warm_per_bucket": 30,
+  "batch_size": 42,
+  "rollouts": 3,
+  "warm_epochs": 4,
+  "epochs": 6,
+  "warm_lr": 0.035,
+  "rl_lr": 0.012,
+  "hash_size": 2048,
+  "qwen_scale": 5.0,
+  "reward": {"read":1.0,"false_read":-0.08,"delete":0.30,"false_delete":-0.55,"write":-0.025}
+}

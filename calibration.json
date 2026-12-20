@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "purpose": "Post-primary calibration experiment. Selection is restricted to the original development split.",
+  "prior": "centered Qwen A:F divided by 5, identity score block initialization",
+  "candidates": {
+    "scores": {"lex_scale": 0.0, "kl": 0.0},
+    "residual": {"lex_scale": 0.1, "kl": 0.0},
+    "anchor": {"lex_scale": 0.1, "kl": 0.08}
+  },
+  "ridge_score_and_bias": 0.0025,
+  "ridge_lexical": 0.00001,
+  "algorithms": ["sft","rtg","fixed","replan"],
+  "schedule": "Share seeds, batches, pretraining split, epochs, optimizer, rewards and rollout uniforms from config.json. Choose warm and final epochs by highest dev reward independently per seed. Resolve ties by earliest epoch.",
+  "selection": "For each objective choose one candidate maximizing the sum of the five selected dev rewards. Resolve ties by candidate order. Export the counterfactual objective with higher total selected dev reward, ties to fixed. Score selected models only after writing a lock.",
+  "test_outcomes": ["read","read_nonempty","read_multiple","return_per_episode","wrong_read","read_precision","read_recall","delete_recall","delete_precision","wrong_delete","destructive_delete"],
+  "data_policy": "Before locking, only train and dev episodes. Exclude all test labels from model selection. Primary benchmark results were already available at design time."
+}

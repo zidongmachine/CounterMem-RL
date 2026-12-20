@@ -1,0 +1,130 @@
+{
+ "inputs": {
+  "CounterMem-RL/results/reads.jsonl.gz": "15e723dbeddd78c9e35251512a9737ca047ab8e5624a36422208a3ece93c986e",
+  "CounterMem-RL/results/reads_fixed.jsonl.gz": "64f0027b68accbadabdf0393e6e16e8782c54e2279d65ab5512af312e53ecc97",
+  "AgentRL-Credit/work/main/test.jsonl": "0209c3745879edac95f8e4031c4bf14f1cbe8863e10c1422b95dc41977965545",
+  "SkillOpt-Harness/results/sql_meta.txt": "6f50e294a3d37e91c0dd7a993849f2ad04cd748427c743c4ac2449dfb40bef23",
+  "SkillOpt-Harness/manuals/locked.json": "b9905a8b52cb5c3ba1a395e8ee646d215ef8a0c0ad33ca86188e370d60c3eb78",
+  "CounterMem-RL/work/joint/states.npy": "a80ecb104a2adeb01f2678119d269ae102567d7e37a6fd36588690eba233d93c",
+  "CounterMem-RL/work/joint/head.npy": "7f94d04ac20fa49c09eb1ef62f59440de2a70e4b7253b795ae8cda5c986d053e",
+  "CounterMem-RL/work/joint/mapping.json": "1688711306dfb1fde73470818fecc7c714b52ad7e64c35cfd17707f6052d27c6",
+  "CounterMem-RL/work/joint/prompts.json": "35183d626f9d5d4643062d9d89841433d1358e5996be66e9c04b016d18dd2ffb",
+  "CounterMem-RL/work/joint/cache.json": "17f1fa282ed5fba0774c0e1365a1bd6511c2c40dabc76f78eb7d1f0ce1c93f77",
+  "AgentRL-Credit/work/training/101/base.pt": "2adf946dc48f536b72371f7b1b1c3cf7d38f661b17242814b26b65639f7d621e",
+  "AgentRL-Credit/work/predictions/101/base.jsonl": "44db0009cd1e8e53f89202a5b8d8ae9ee55d362fe12e99057c51fbb7e5ca21a9",
+  "AgentRL-Credit/work/training/101/sft.pt": "11ae75c87b60ea4411b3d979ffda91f5fd8629dac8b80b40ce9f594299a00242",
+  "AgentRL-Credit/work/predictions/101/sft.jsonl": "df50f3b231567bb5ccdc9c0bbac1735747c7ba72052051582a1e9f8bc0167b2a",
+  "AgentRL-Credit/work/training/101/branch.pt": "4e22824a4a18397e4e3c0a51bb91292a04c0eb2fa21091aa44326f977603cde2",
+  "AgentRL-Credit/work/predictions/101/branch.jsonl": "81ffd019af5740776d5189cb21a6a7f198d749b385b2ed8a10f17d06fd845ca2",
+  "AgentRL-Credit/work/training/202/base.pt": "ccfa1a563e6cf64907fe4dbc9027ec6f81a9b7987210f5266d7ca77f5696202f",
+  "AgentRL-Credit/work/predictions/202/base.jsonl": "0e1a8a4f9db3b1d8a7b6b7e8b832b12f7c0dde31a38591bd3a11d998cc0f8f09",
+  "AgentRL-Credit/work/training/202/sft.pt": "c6d72da44e7f50f0108e2f7a02541c9fc47c03f1da1d0230364f1cafb7819618",
+  "AgentRL-Credit/work/predictions/202/sft.jsonl": "075105522808880b5b1e95c27a756d00b89aad6f8a4247c2703fea77df279ac2",
+  "AgentRL-Credit/work/training/202/branch.pt": "41317103dabcc9b6ec54206421e19af8f3ce09ddf9b2780cdc258a29e778d335",
+  "AgentRL-Credit/work/predictions/202/branch.jsonl": "e5af0d7c075544d785ad456732fcedbd715c8d3417987be96f37336175f116d0",
+  "AgentRL-Credit/work/training/303/base.pt": "6b3ac697a738fbff67c5a4ef07ebdd5cdd14a8d301056688cc5ee2d743ab9346",
+  "AgentRL-Credit/work/predictions/303/base.jsonl": "86444555dd120e627b1176ef79618a6fb9d9b08843510013ce51bdc56e1cf7f3",
+  "AgentRL-Credit/work/training/303/sft.pt": "63202dd19e336c659612e58a748be7523161002a58685e0f8a566de5ffe177c4",
+  "AgentRL-Credit/work/predictions/303/sft.jsonl": "e5ec9f6c20b1c517646374fc6b046234bdae5bbbd21f9eb10e7e0f065aea94d8",
+  "AgentRL-Credit/work/training/303/branch.pt": "0291a03c724516e5d1e20df884ad3885a039ce3957d6965be03de55c85f1e950",
+  "AgentRL-Credit/work/predictions/303/branch.jsonl": "c7ffcf25e1c8ee4d2c3a0535ad862dd7daa177b6a84f56011ecee05d2f08598f",
+  "AgentRL-Credit/work/training/404/base.pt": "f630240b9b1e1dc915fd49ce84d9d7c9bd94ebcdc0989c4d785f61b6c098bf40",
+  "AgentRL-Credit/work/predictions/404/base.jsonl": "0d750d7b12688758b1137b133edfa94e33143f79bb118760f47553b0a43333a8",
+  "AgentRL-Credit/work/training/404/sft.pt": "4e819eb5c3dfad7904b2796704bb21e18703d13d2aa7b0fd6d7c15bbcedbdd75",
+  "AgentRL-Credit/work/predictions/404/sft.jsonl": "7b5f9387c5f046db9f6322d66afe4237fc9b87dbdee3e97429b3196b679e9c91",
+  "AgentRL-Credit/work/training/404/branch.pt": "477a05f8928914a19faf28891fa72202b93e54637e6a10c7b8dbf9509f70865e",
+  "AgentRL-Credit/work/predictions/404/branch.jsonl": "2dd0a76de1c77fd2bb40d4b08be4d9886482ce83f4ec1707c11de606d0c00be8",
+  "AgentRL-Credit/work/training/505/base.pt": "1887c42164ee68e73e6b1c4b9f994a00627034ec90b5504df628177aa1181c29",
+  "AgentRL-Credit/work/predictions/505/base.jsonl": "8e59a56c9e5c74ba22c6190b556f67e9ff0ebea7a64aa835f36f56b7548031b8",
+  "AgentRL-Credit/work/training/505/sft.pt": "93cfcb75112355fb24e0db346c7a9f0b72dabe554e0c9531140c1b2d6efc2619",
+  "AgentRL-Credit/work/predictions/505/sft.jsonl": "2e20f544afcf6cf5f2a870def317ca030d373838c9a5bf4882b06aaf68c164cc",
+  "AgentRL-Credit/work/training/505/branch.pt": "7ba37a23fbe7982d0623ca381e3dd966e6f6f21232c028cddfb993874043a9f2",
+  "AgentRL-Credit/work/predictions/505/branch.jsonl": "72be611828bf614beceb033e7b8f265372624d6c1d94c5f42edda258dce5ae50"
+ },
+ "seeds": [
+  101,
+  202,
+  303,
+  404,
+  505
+ ],
+ "arms": {
+  "A": [
+   "base",
+   false,
+   "recent"
+  ],
+  "B": [
+   "sft",
+   false,
+   "recent"
+  ],
+  "C": [
+   "branch",
+   false,
+   "recent"
+  ],
+  "D": [
+   "base",
+   true,
+   "recent"
+  ],
+  "E": [
+   "branch",
+   true,
+   "recent"
+  ],
+  "F": [
+   "branch",
+   true,
+   "hybrid"
+  ],
+  "G": [
+   "branch",
+   false,
+   "hybrid"
+  ],
+  "H": [
+   "branch",
+   true,
+   "lex"
+  ],
+  "I": [
+   "branch",
+   false,
+   "lex"
+  ],
+  "J": [
+   "sft",
+   false,
+   "hybrid"
+  ],
+  "K": [
+   "base",
+   false,
+   "hybrid"
+  ],
+  "L": [
+   "branch",
+   false,
+   "expected"
+  ],
+  "M": [
+   "branch",
+   false,
+   "replan"
+  ],
+  "N": [
+   "branch",
+   true,
+   "replan"
+  ]
+ },
+ "assign_seed": 511709,
+ "sqlite": "3.45.3",
+ "counts": {
+  "reads": 4619,
+  "tasks": 1536,
+  "multi": 1381
+ }
+}

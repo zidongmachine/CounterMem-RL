@@ -1,0 +1,8 @@
+{
+  "prefixes": 21760,
+  "key_revocations": 21760,
+  "user_revocations": 21760,
+  "rejected_writes": 312456,
+  "isolated_updates": 21760,
+  "cases_with_live_value": 18755
+}

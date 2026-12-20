@@ -1,0 +1,7 @@
+{
+  "selection_sha256": "e1844c53c113fc6f3d6855493d0689b2d45a6b957ed6e80fef9c4ed94768b203",
+  "export": "fixed",
+  "queries": 5311,
+  "source": "reads_fixed.jsonl.gz",
+  "reads_sha256": "bb2c088a19e61ba7b21f717de1009d1e5e15174263ff8e6fe7d811056dda39a4"
+}

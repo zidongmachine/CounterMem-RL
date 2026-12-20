@@ -1,0 +1,61 @@
+{
+  "messages": 12960,
+  "messages_sha256": "907ace2938e4ba4338e4a4a76bfc9b66f784cfa8a8a941c78abbf6191abd0ffb",
+  "train": {
+    "episodes": 3600,
+    "events": 72000,
+    "distinct": 7200,
+    "families": 120,
+    "queries": 17577,
+    "empty": 2360,
+    "multiple": 4482,
+    "nonempty": 15217,
+    "ops": {
+      "新增": 19535,
+      "更新": 7384,
+      "删除": 5005,
+      "忽略": 12073,
+      "检索": 17577,
+      "合并": 10426
+    },
+    "episodes_sha256": "6ea12aa40d70b5e658d2c6aa81a14f37ceff4ee6051a484c935db3a70044614e"
+  },
+  "dev": {
+    "episodes": 480,
+    "events": 9600,
+    "distinct": 2160,
+    "families": 36,
+    "queries": 2315,
+    "empty": 320,
+    "multiple": 536,
+    "nonempty": 1995,
+    "ops": {
+      "新增": 2607,
+      "更新": 978,
+      "删除": 662,
+      "忽略": 1674,
+      "检索": 2315,
+      "合并": 1364
+    },
+    "episodes_sha256": "02358ec47bf820f1da3b1455b544b1beff149f13046f7571510b35c621d30698"
+  },
+  "test": {
+    "episodes": 1088,
+    "events": 21760,
+    "distinct": 3600,
+    "families": 60,
+    "queries": 5311,
+    "empty": 692,
+    "multiple": 1381,
+    "nonempty": 4619,
+    "ops": {
+      "新增": 5876,
+      "更新": 2283,
+      "删除": 1511,
+      "忽略": 3604,
+      "检索": 5311,
+      "合并": 3175
+    },
+    "episodes_sha256": "a81fcf3d832624e8e388496a8f715262afe925da31afe655f430dd0819c183b9"
+  }
+}

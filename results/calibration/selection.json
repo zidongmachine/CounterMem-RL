@@ -1,0 +1,56 @@
+{
+  "plan_sha256": "2b90ad54e31f836e3e6149134dbb2dcf34296e26ffe9f9c972f2686bffef7305",
+  "inputs": {
+    "config.json": "8c98b3f4fcf15cd883e5de0667dcc592a533886ca7186b722d7ad0c836fd3753",
+    "data/messages.jsonl.gz": "266c4a0d31f9bb723bda822954809cd8c11128af2de86e7b070ef65e298350a5",
+    "data/train.jsonl.gz": "f6feaeed5bf7609e127b46509bb76c4ad3b9fd6478479818f29d4209724044b9",
+    "data/dev.jsonl.gz": "10552ca6b0ddf5fb9faa72393803743fefb86f8e8869c6b4c71a31a236006864",
+    "data/qwen/logits.npy": "21fc7aa70240c3b4dae448f5b90821de70cac8d8f94b20ec1678be405a47de4e"
+  },
+  "models": {
+    "scores_101.npz": "5e11d619441cef5d17967c927d36e2469fcb441523b35680419e6d7a0d95e157",
+    "scores_202.npz": "80f1ef1ebc87ffe24d63db9c2006a90f5c663cf04aa169c315fd382f50926f30",
+    "scores_303.npz": "7f4f10d200875911c6a56d2ed1c40aa5c32c104b7cadbfded4f22e1a3a469ba4",
+    "scores_404.npz": "5de3c7d5e8f67d45a86763619c3262f4f5009220b24b9592fa9ab79be48a4db0",
+    "scores_505.npz": "638874f09c8ead914dcc6f0804064d14dd7e8bab4039a9da4575f77251b8d377",
+    "residual_101.npz": "24ccf09f6c00f2b36e1d27d3dcb13eb00f97d209df2a2f4b60d76f9d5a6d92f8",
+    "residual_202.npz": "34c0291f42a5bee5eeb3e1f4f171ef21b15767688d7edcaba20d3c602c2d42a8",
+    "residual_303.npz": "eb4e552fbdb8a6dfc0c155bbf6aa0ffe6068fde6b5f3898758b283f7c18acbf7",
+    "residual_404.npz": "5d8738012d8e4f8d7402ad3eab92466708bc5eeefecf6c722b025039526e104f",
+    "residual_505.npz": "02911d7a58da9653838a0b34dc7cd38fc27da25a4d803d411ae9ec36f171ac26",
+    "anchor_101.npz": "8e4df56f26bd9d49ab07027ac9c1bc972f59bfffc9724d3760b8336dbb61c6e9",
+    "anchor_202.npz": "eea0cf15089b45be210f338fe7b8c9cfa8377a31e74d5e2f6f2eca79ab8dbc6b",
+    "anchor_303.npz": "f1c03cd3b0d4d40faad18e0cdcdc478b2106e6984862189c233e92673c3d3031",
+    "anchor_404.npz": "86de2d76a4f709f75010735b8dbd09a38be95aac614419ccb02ce0ff9ae5eb44",
+    "anchor_505.npz": "ef76d50f705861007e14c2fdade7146757dedc45e06f553f6822d06636e56bfe"
+  },
+  "dev_reward_mills": {
+    "sft": {
+      "scores": 8831595,
+      "residual": 9275255,
+      "anchor": 8665435
+    },
+    "rtg": {
+      "scores": 8520610,
+      "residual": 9138295,
+      "anchor": 8298810
+    },
+    "fixed": {
+      "scores": 8727980,
+      "residual": 9367430,
+      "anchor": 8625265
+    },
+    "replan": {
+      "scores": 8529115,
+      "residual": 9185445,
+      "anchor": 8330465
+    }
+  },
+  "selected": {
+    "sft": "residual",
+    "rtg": "residual",
+    "fixed": "residual",
+    "replan": "residual"
+  },
+  "export": "fixed"
+}

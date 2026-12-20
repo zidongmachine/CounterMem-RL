@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 356" role="img" aria-labelledby="title desc">
+<title id="title">Skipping the first write changes the next legal action</title>
+<desc id="desc">The factual sequence adds, updates and reads. Reusing UPDATE after skipping ADD leaves the slot empty. Replanning chooses ADD for the now empty slot and returns the right item.</desc>
+<style>
+ text {font-family:Inter,"Segoe UI",Arial,sans-serif; fill:#183349}
+ .label {font-weight:600; font-size:17px}
+ .small {font-size:14px;fill:#536b79}
+ .action {font-weight:700;font-size:17px;letter-spacing:.4px}
+ .good {fill:#006853}
+ .bad {fill:#9e452a}
+ .score {font-family:Consolas,monospace;font-size:18px;font-weight:600}
+</style>
+<rect width="1000" height="356" rx="16" fill="#f7fafb"/>
+<text x="28" y="35" font-size="21" font-weight="700">One omitted write, two estimates of its value</text>
+<text class="small" x="28" y="62">One slot · goal at turn 3 = {2} · exact read +1 · each attempted write −0.025</text>
+<g class="small" text-anchor="middle">
+ <text x="291" y="102">1 · First preference</text><text x="491" y="102">2 · Replacement</text><text x="692" y="102">3 · Query</text>
+ <text x="834" y="102">Return</text><text x="933" y="102">Credit</text>
+</g>
+<path d="M28 113H972 M28 182H972 M28 252H972" stroke="#d4e2e8"/>
+<g class="label"><text x="28" y="153">Observed</text><text x="28" y="223">Fixed suffix</text><text x="28" y="293">Replan</text></g>
+<g fill="#e2f2ee"><rect x="201" y="124" width="180" height="48" rx="8"/><rect x="401" y="124" width="180" height="48" rx="8"/><rect x="601" y="124" width="180" height="48" rx="8"/>
+<rect x="401" y="264" width="180" height="48" rx="8"/><rect x="601" y="264" width="180" height="48" rx="8"/></g>
+<g fill="#fbe9de"><rect x="401" y="194" width="180" height="48" rx="8"/><rect x="601" y="194" width="180" height="48" rx="8"/></g>
+<g fill="#edf3fa" stroke="#6687a9" stroke-dasharray="5 4"><rect x="201" y="194" width="180" height="48" rx="8"/><rect x="201" y="264" width="180" height="48" rx="8"/></g>
+<g class="action" text-anchor="middle">
+<text x="291" y="154">ADD  {1}</text><text x="491" y="154">UPDATE  {2}</text><text x="691" y="154" class="good">READ  {2}</text>
+<text x="291" y="224">SKIP</text><text x="491" y="224" class="bad">UPDATE  ∅</text><text x="691" y="224" class="bad">READ  ∅</text>
+<text x="291" y="294">SKIP</text><text x="491" y="294" class="good">ADD  {2}</text><text x="691" y="294" class="good">READ  {2}</text>
+</g>
+<g class="score" text-anchor="middle"><text x="834" y="154">0.950</text><text x="933" y="154">—</text>
+<text x="834" y="224">−0.025</text><text x="933" y="224" class="bad">+0.975</text>
+<text x="834" y="294">0.975</text><text x="933" y="294" class="good">−0.025</text></g>
+<text x="28" y="338" class="small">Credit at turn 1 = observed return − counterfactual return. UPDATE on an empty slot leaves it empty.</text>
+</svg>

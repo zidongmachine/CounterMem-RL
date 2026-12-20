@@ -1,0 +1,5 @@
+# Optional local regeneration of Qwen action scores
+-r requirements.txt
+transformers==5.27.1
+accelerate
+safetensors
